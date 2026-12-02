@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Paid Memberships Pro - State Dropdowns
+ * Plugin Name: Paid Memberships Pro - Country and State Dropdown
  * Plugin URI: https://www.paidmembershipspro.com/add-ons/state-dropdown/
  * Description: Creates an autopopulated field for countries and states/provinces for billing fields.
  * Version: 0.5.6
