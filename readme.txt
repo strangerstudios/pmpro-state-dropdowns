@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, states, counties, provences
 Requires at least: 5.2
-Tested up to: 7.1
-Stable tag: 0.5.6
+Tested up to: 7.2
+Stable tag: 0.5.7
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -43,6 +43,14 @@ Existing users that have entered their State/Province before using this add-on m
 Not all countries may be fully supported regarding the State/Province list. If you find a fault with your country's State/Province list, please post it in the GitHub issue tracker here: https://github.com/strangerstudios/pmpro-state-dropdowns/issues
 
 == Changelog ==
+= 0.5.7 - 2026-12-09 =
+* ENHANCEMENT: Renamed the Add On to "Country and State Dropdown" to match its Add On page. #86 (@kimcoleman)
+* BUG FIX: Fixed the state dropdowns not loading on the Edit Member screen, and now preselecting the member's saved country and state there instead of the admin's. #81 (@dparker1005)
+* BUG FIX: Fixed the state dropdowns not loading on a Member Profile Edit page with a custom slug, and loading on every page when no Billing page is set. #82 (@dparker1005)
+* BUG FIX: Fixed the State User Field staying visible with the previous country's states when switching to a country with no states. #83 (@dparker1005)
+* BUG FIX: Fixed Add New Order and Copy Order preselecting the billing country and state of order #1, and the Edit Order form showing the old country and state right after saving. #84 (@dparker1005)
+* BUG FIX: Fixed the order's saved state carrying over to a different country when changing the billing country on Edit Order. #85 (@dparker1005)
+
 = 0.5.6 - 2026-11-18 =
 * ENHANCEMENT: Added the `pmprosd_default_state` filter to set a default state for the billing and mailing address fields. #79 (@dparker1005)
 * BUG FIX: Fixed an issue where the state selected in a billing state user field on the profile page would not save. #78 (@dparker1005)
