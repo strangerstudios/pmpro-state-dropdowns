@@ -205,7 +205,15 @@ class PMPro_State_Dropdowns {
 
 		//check to see if user is  on the admin page.
 		if ( is_admin() && isset($_REQUEST['page']) && $_REQUEST['page'] == 'pmpro-orders' && !empty($_GET['id']) ) {
-			$morder = new MemberOrder( absint( $_GET['id'] ) );
+			// Match core: a positive id edits that order, while id=-1 adds a new order, optionally copied from another one.
+			$edit_order_id = intval( $_GET['id'] );
+			if ( $edit_order_id > 0 ) {
+				$morder = new MemberOrder( $edit_order_id );
+			} elseif ( ! empty( $_GET['copy'] ) ) {
+				$morder = new MemberOrder( intval( $_GET['copy'] ) );
+			} else {
+				$morder = new MemberOrder();
+			}
 		} elseif ( is_admin() && isset($_REQUEST['page']) && $_REQUEST['page'] == 'pmpro-orders' && !empty($_GET['order']) ) {
 			// Pre-3.6 compatibility.
 			$morder = new MemberOrder( absint( $_GET['order'] ) );
@@ -246,8 +254,9 @@ class PMPro_State_Dropdowns {
 			}
 		}else{
 			//by default PMPro Orders page only takes billing address and does not display shipping address. Only pass necessary information.
-			$user_saved_countries['bcountry'] = $morder->billing->country;
-			$user_saved_countries['bstate'] = $morder->billing->state;			
+			// Prefer submitted values: core saves the order after this runs, so $morder still has the pre-save address.
+			$user_saved_countries['bcountry'] = isset( $_POST['billing_country'] ) ? sanitize_text_field( wp_unslash( $_POST['billing_country'] ) ) : $morder->billing->country; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only: only preselects the dropdown; core verifies the nonce when saving.
+			$user_saved_countries['bstate'] = isset( $_POST['billing_state'] ) ? sanitize_text_field( wp_unslash( $_POST['billing_state'] ) ) : $morder->billing->state; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only: only preselects the dropdown; core verifies the nonce when saving.
 		}	
 
 		// phpcs:enable WordPress.Security.NonceVerification.Recommended
