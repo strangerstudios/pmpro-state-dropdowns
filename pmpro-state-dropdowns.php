@@ -39,6 +39,9 @@ class PMPro_State_Dropdowns {
 		// Stop requiring the shipping state field (PMPro Shipping Add On) when the selected shipping country
 		// has no states defined. Runs after PMPro Shipping registers its fields on 'init' (priority 10).
 		add_action( 'init', array( $this, 'update_shipping_state_requirement' ), 20 );
+
+		// Stop requiring a pmpro_bstate User Field when the selected billing country has no states defined.
+		add_action( 'init', array( $this, 'update_billing_state_user_field_requirement' ), 20 );
 	}
 
 	/**
@@ -106,6 +109,28 @@ class PMPro_State_Dropdowns {
 
 		if ( isset( $states[ $scountry ] ) && empty( $states[ $scountry ] ) ) {
 			$sstate_field->required = false;
+		}
+	}
+
+	/**
+	 * Stop requiring the pmpro_bstate User Field when the selected billing country doesn't have
+	 * any states/provinces defined. The JS hides and clears this field for those countries.
+	 */
+	function update_billing_state_user_field_requirement() {
+		if ( ! class_exists( 'PMPro_Field_Group' ) ) {
+			return;
+		}
+
+		$bstate_field = PMPro_Field_Group::get_field( 'pmpro_bstate' );
+		if ( empty( $bstate_field ) ) {
+			return;
+		}
+
+		$bcountry = $this->get_current_country( 'pmpro_bcountry', 'pmpro_bcountry' );
+		$states   = pmprosd_states();
+
+		if ( isset( $states[ $bcountry ] ) && empty( $states[ $bcountry ] ) ) {
+			$bstate_field->required = false;
 		}
 	}
 
