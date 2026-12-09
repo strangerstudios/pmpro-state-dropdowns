@@ -220,8 +220,9 @@ class PMPro_State_Dropdowns {
 			}
 		}else{
 			//by default PMPro Orders page only takes billing address and does not display shipping address. Only pass necessary information.
-			$user_saved_countries['bcountry'] = $morder->billing->country;
-			$user_saved_countries['bstate'] = $morder->billing->state;			
+			// Prefer submitted values: core saves the order after this runs, so $morder still has the pre-save address.
+			$user_saved_countries['bcountry'] = isset( $_POST['billing_country'] ) ? sanitize_text_field( wp_unslash( $_POST['billing_country'] ) ) : $morder->billing->country; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only: only preselects the dropdown; core verifies the nonce when saving.
+			$user_saved_countries['bstate'] = isset( $_POST['billing_state'] ) ? sanitize_text_field( wp_unslash( $_POST['billing_state'] ) ) : $morder->billing->state; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only: only preselects the dropdown; core verifies the nonce when saving.
 		}	
 
 		// phpcs:enable WordPress.Security.NonceVerification.Recommended
