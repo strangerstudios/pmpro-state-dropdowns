@@ -1,4 +1,4 @@
-=== Paid Memberships Pro - State Dropdowns ===
+=== Paid Memberships Pro - Country and State Dropdown ===
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, states, counties, provences
 Requires at least: 5.2
@@ -13,7 +13,7 @@ Converts state fields on the checkout, edit profile and order pages to dropdowns
 
 Converts state fields on the checkout, edit profile and order pages to dropdowns autopopulated based on the selected country.
 
-PMPro State Dropdown field integrates with the following areas in Paid Memberships Pro:
+Country and State Dropdown integrates with the following areas in Paid Memberships Pro:
 
 * Billing fields (Checkout, edit user and orders page)
 * Shipping Address on Membership Checkout add-on: https://www.paidmembershipspro.com/add-ons/shipping-address-membership-checkout/
@@ -36,7 +36,7 @@ Please visit our premium support site at https://www.paidmembershipspro.com for 
 
 = The state fields are not showing correctly for pre-existing users =
 
-Existing users that have entered their State/Province before using this add-on may be required to update their profile while PMPro State Dropdowns is activated. This is usually caused by incorrect spelling of the State/Province. (This only affects the front-end of your site and won't affect the previously saved user meta)
+Existing users that have entered their State/Province before using this add-on may be required to update their profile while the Country and State Dropdown Add On is activated. This is usually caused by incorrect spelling of the State/Province. (This only affects the front-end of your site and won't affect the previously saved user meta)
 
 = Some States/Provinces are missing or incorrect from the State/Province dropdown =
 
