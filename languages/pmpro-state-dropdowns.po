@@ -1,40 +1,40 @@
 # Copyright (C) 2026 Paid Memberships Pro
-# This file is distributed under the same license as the Paid Memberships Pro - State Dropdowns plugin.
+# This file is distributed under the same license as the Paid Memberships Pro - Country and State Dropdown plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - State Dropdowns 0.5.6\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T19:09:59+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:52:49+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Country and State Dropdown 0.5.7\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-state-dropdowns\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 msgid "Paid Memberships Pro - State Dropdowns Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-state-dropdowns.php
+#: pmpro-state-dropdowns.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/state-dropdown/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-state-dropdowns.php
+#: pmpro-state-dropdowns.php:5
 msgid "Creates an autopopulated field for countries and states/provinces for billing fields."
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-state-dropdowns.php
+#: pmpro-state-dropdowns.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-state-dropdowns.php
+#: pmpro-state-dropdowns.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -11570,6 +11570,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:85
 #: pmpro-state-dropdowns.php:162
 #: pmpro-state-dropdowns.php:163
+#: pmpro-state-dropdowns.php:197
 msgid "Select country"
 msgstr ""
 
@@ -11584,6 +11585,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:233
 #: pmpro-state-dropdowns.php:236
 #: pmpro-state-dropdowns.php:240
+#: pmpro-state-dropdowns.php:283
 msgid "View Documentation"
 msgstr ""
 
@@ -11594,6 +11596,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:233
 #: pmpro-state-dropdowns.php:236
 #: pmpro-state-dropdowns.php:240
+#: pmpro-state-dropdowns.php:283
 msgid "Docs"
 msgstr ""
 
@@ -11604,6 +11607,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:234
 #: pmpro-state-dropdowns.php:237
 #: pmpro-state-dropdowns.php:241
+#: pmpro-state-dropdowns.php:284
 msgid "Visit Customer Support Forum"
 msgstr ""
 
@@ -11614,6 +11618,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:234
 #: pmpro-state-dropdowns.php:237
 #: pmpro-state-dropdowns.php:241
+#: pmpro-state-dropdowns.php:284
 msgid "Support"
 msgstr ""
 
@@ -11621,6 +11626,7 @@ msgstr ""
 #: pmpro-state-dropdowns.php:85
 #: pmpro-state-dropdowns.php:162
 #: pmpro-state-dropdowns.php:163
+#: pmpro-state-dropdowns.php:197
 msgid "Select state"
 msgstr ""
 
@@ -11652,4 +11658,9 @@ msgstr ""
 #: includes/states.php:126
 #: includes/states.php:130
 msgid "Manikganj"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: pmpro-state-dropdowns.php:3
+msgid "Paid Memberships Pro - Country and State Dropdown"
 msgstr ""
